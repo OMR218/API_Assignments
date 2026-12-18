@@ -1,0 +1,11 @@
+@API_Assignments_HostAddress = http://localhost:5007
+
+GET {{API_Assignments_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+# POST {{API_Assignments_HostAddress}}/weatherforecast/
+# Accept: application/json
+
+###
